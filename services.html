@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню та Послуги — Кафе «Каштан» у Яремче</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" data-i18n="brand_name">Кафе «Каштан»</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" class="active" data-i18n="nav_services">Меню та Послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="uk">UA</button>
+                <button class="lang-btn" data-lang="ru">RU</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="nav_services">Меню та Послуги</h1>
+                <p data-i18n="services_subtitle">Насолоджуйтесь якісною кавою та свіжими смаколиками</p>
+            </div>
+        </section>
+
+        <section class="py-section">
+            <div class="container">
+                <div class="menu-categories">
+                    <div class="menu-category">
+                        <h2 data-i18n="cat_coffee">Кава та гарячі напої</h2>
+                        <p class="menu-cat-desc" data-i18n="cat_coffee_desc">Приготування якісної ароматної кави, а також широкий вибір гарячих напоїв для зігріву в горах.</p>
+                        <div class="menu-items-grid">
+                            <div class="menu-item-card">
+                                <h3 data-i18n="item_coffee">Ароматна кава</h3>
+                                <p data-i18n="item_coffee_desc">Класичні та авторські кавові напої, зварені з якісних зерн.</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <h3 data-i18n="item_hot_drinks">Гарячі напої</h3>
+                                <p data-i18n="item_hot_drinks_desc">Різноманітні чай та інші зігріваючі напої.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category mt-5">
+                        <h2 data-i18n="cat_sweets">Десерти та морозиво</h2>
+                        <p class="menu-cat-desc" data-i18n="cat_sweets_desc">Широкий вибір свіжих десертів і морозива для ідеального солодкого перекусу.</p>
+                        <div class="menu-items-grid">
+                            <div class="menu-item-card">
+                                <h3 data-i18n="item_desserts">Свіжі десерти</h3>
+                                <p data-i18n="item_desserts_desc">Добірні солодощі та випічка щодня до вашої кави.</p>
+                            </div>
+                            <div class="menu-item-card">
+                                <h3 data-i18n="item_icecream">Морозиво</h3>
+                                <p data-i18n="item_icecream_desc">Смачне морозиво для чудого відпочинку.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <h4 data-i18n="brand_name">Кафе «Каштан»</h4>
+                <p>вулиця Свободи, 268в, Яремче</p>
+                <p>Телефон: +380671001187</p>
+            </div>
+            <div>
+                <h4 data-i18n="footer_hours">Години роботи</h4>
+                <p>Щодня: 09:00 - 17:00</p>
+            </div>
+            <div>
+                <h4 data-i18n="footer_links">Швидкі посилання</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2025 Кафе «Каштан», Яремче. <span data-i18n="all_rights">Всі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
